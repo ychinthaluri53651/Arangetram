@@ -1,7 +1,7 @@
 # YC Photography — Arangetram & classical dance
 
 The arangetram and classical dance website of YC Photography, served by
-GitHub Pages at <https://ychinthaluri53651.github.io/arangetram/>.
+GitHub Pages at <https://ychinthaluri53651.github.io/Arangetram/>.
 The main site, for weddings, celebrations and portraits, is a separate
 repository: <https://ychinthaluri53651.github.io/ycphotography/>.
 
@@ -16,5 +16,5 @@ repository: <https://ychinthaluri53651.github.io/ycphotography/>.
   `index.html`. Never upscale.
 - **After changing CSS or JS**, run `python3 tools/stamp_assets.py` so
   browsers fetch the new files.
-- `404.html` uses links that start with `/arangetram/`, because GitHub Pages
+- `404.html` uses links that start with `/Arangetram/`, because GitHub Pages
   shows it at any missing address. Every other link is relative.
